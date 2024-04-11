@@ -2,7 +2,11 @@
 
 ## Overview
 
-This thesis presents the development and implementation of two innovative jet tagging algorithms designed for the identification of highly boosted H → γγ decays using the ATLAS detector at the Large Hadron Collider (LHC). These algorithms leverage two neural network architectures to enhance the identification process. The code for this work is contained in this repository.
+This thesis presents the development and implementation of two innovative jet tagging algorithms designed for the identification of highly boosted H → γγ decays using the ATLAS detector at the Large Hadron Collider (LHC). These algorithms leverage two neural network architectures to enhance the identification process. The code for this work is contained in this repository. 
+
+This thesis was completed in three months, completing a piece of work on this scale was not something I had done before so whilst I have attempted to tidy this repo up vs my private repo, it is still quite messy. I recommend reading the thesis, at least the methodology section, before looking at the code. 
+
+Additionally, this work required significant compute resources (Nvidia A100) and time (approx. 1 week per NN). 
 
 ## Algorithms
 
